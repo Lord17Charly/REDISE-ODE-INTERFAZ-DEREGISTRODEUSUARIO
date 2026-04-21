@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reportes</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="navbar">
+    <div class="navbar-brand">
+        <h1>Mi Aplicación</h1>
+    </div>
+    <nav class="navbar-menu">
+        <ul>
+            <li><a href="home.html">Inicio</a></li>
+            <li><a href="index.html">Salir</a></li>
+        </ul>
+    </nav>
+</header>
+
+<div class="container">
+    <aside class="sidebar">
+        <ul>
+            <li><a href="home.html">Dashboard</a></li>
+            <li><a href="usuarios.html">Gestión de Usuarios</a></li>
+            <li><a href="reportes.html">Reportes</a></li>
+            <li><a href="ayuda.html">Ayuda</a></li>
+        </ul>
+    </aside>
+
+    <main class="main-content">
+        <div class="form-container">
+            <h2>Generar Reporte</h2>
+
+            <form>
+                <div class="form-group">
+                    <label>Título del reporte:</label>
+                    <input type="text" required>
+                </div>
+
+                <div class="form-group">
+                    <label>Motivo:</label>
+                    <textarea style="width:100%; padding:0.75rem; border:1px solid #ddd; border-radius:4px;" rows="4"></textarea>
+                </div>
+
+                <button class="btn-submit">Generar Reporte</button>
+            </form>
+        </div>
+    </main>
+</div>
+
+</body>
+</html>
